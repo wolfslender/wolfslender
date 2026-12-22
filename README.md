@@ -27,15 +27,15 @@ Previously, at Truenorth Corporation, I administered the Puerto Rico Department 
 
 I build with a strong focus on Core Web Vitals, WCAG accessibility, technical SEO, and security. I collaborate with distributed teams in English and Spanish and use Git-based workflows, code review, and AI-assisted development tools.
 
-🧩 WordPress: Custom themes and plugins, Gutenberg, ACF Pro, WooCommerce, REST API
-⚛️ Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind
-🚀 Quality: Core Web Vitals, accessibility (WCAG), technical SEO, performance
-🔌 Integrations: HubSpot, Arlo, Moodle, Mailchimp, analytics and marketing tools
-🔐 Additional experience: Security hardening, Azure, Cloudflare, production support
-🌎 Location & availability: Santo Domingo, Dominican Republic · Remote and relocation opportunities
-🔗 Portfolio: oliverodev.com
-📬 Email: olivero_canario@hotmail.com
-💼 LinkedIn: linkedin.com/in/alexis-olivero
+<p>🧩 <strong>WordPress:</strong> Custom themes and plugins, Gutenberg, ACF Pro, WooCommerce, REST API</p>
+<p>⚛️ <strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind</p>
+<p>🚀 <strong>Quality:</strong> Core Web Vitals, accessibility (WCAG), technical SEO, performance</p>
+<p>🔌 <strong>Integrations:</strong> HubSpot, Arlo, Moodle, Mailchimp, analytics and marketing tools</p>
+<p>🔐 <strong>Additional experience:</strong> Security hardening, Azure, Cloudflare, production support</p>
+<p>🌎 <strong>Location & availability:</strong> Santo Domingo, Dominican Republic · Remote and relocation opportunities</p>
+<p>🔗 <strong>Portfolio:</strong> <a href="https://oliverodev.com/">oliverodev.com</a></p>
+<p>📬 <strong>Email:</strong> <a href="mailto:olivero_canario@hotmail.com">olivero_canario@hotmail.com</a></p>
+<p>💼 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/alexis-olivero">linkedin.com/in/alexis-olivero</a></p>
 
 ***
 Certifications
