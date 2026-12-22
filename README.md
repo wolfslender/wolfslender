@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Alexis Olivero</h1>
-<h3 align="center">Senior Frontend Web Developer | React, Next.js, WordPress & Webflow | Web Performance & SEO</h3>
+<h3 align="center">Senior WordPress Engineer & Frontend Developer | Custom WordPress, React, Next.js & Web Performance</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=11%2B+years+building+high-impact+web+solutions;React%2C+WordPress+%26+Webflow+specialist;150K%2B+weekly+users+at+Co-Active+Training+Institute;AWS+Cloud+Practitioner+%7C+CompTIA+Security%2B;Open+to+relocate+to+the+USA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=9%2B+years+building+web+experiences;Custom+WordPress+themes%2C+plugins+%26+Gutenberg+blocks;Supporting+a+global+community+across+120%2B+countries;Accessibility%2C+Core+Web+Vitals+%26+technical+SEO;CompTIA+Security%2B+%7C+Open+to+remote+and+relocation" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,79 +14,69 @@
   </a>
 </p>
 
----
+***
+About Me
 
-### About Me
+I'm a Senior WordPress Engineer and Frontend Developer with 9+ years of experience building, securing, and optimizing web experiences for government, healthcare, enterprise, and global education organizations.
 
-I'm a **Senior Frontend Developer with 8+ years of experience** building responsive, accessible, and production-ready web platforms for government, healthcare, corporate, and global training organizations.
+My core strengths are custom WordPress development—themes, plugins, and Gutenberg blocks with PHP, JavaScript, ACF Pro, and the WordPress REST API—alongside React, Next.js, and TypeScript. I turn designs into responsive, accessible, SEO-ready interfaces, and connect websites with platforms such as HubSpot, Arlo, and Moodle.
 
-I specialize in **React, Next.js, TypeScript, JavaScript, WordPress, and Webflow**, with additional experience in web performance, accessibility, technical SEO, CMS architecture, API integrations, security, maintenance, and cloud-based delivery.
+At Co-Active Training Institute, I maintain and enhance the global WordPress platform of an organization that has trained 150,000+ people across 120+ countries. I also built Coactive Unified Search, bringing WordPress and HubSpot Knowledge Base results together in one accessible search experience.
 
-At **Co-Active Training Institute**, I support a global WordPress training platform serving a community of **150K+ people across 60+ countries**. My work includes responsive UI, navigation, accessibility, SEO, performance, plugin maintenance, production troubleshooting, and coordination with connected platforms such as Arlo and Moodle.
+Previously, at Truenorth Corporation, I administered the Puerto Rico Department of Education website for three years, publishing official content and building landing pages while supporting security, maintenance, and production troubleshooting. My background also includes healthcare web development and hands-on IT security and infrastructure experience.
 
-Previously at **Truenorth Corporation**, I administered the **Puerto Rico Department of Education website for three years**. I created landing pages, published government documents and daily content updates, maintained plugins, implemented website security measures, and supported additional corporate and public-sector projects.
+I build with a strong focus on Core Web Vitals, WCAG accessibility, technical SEO, and security. I collaborate with distributed teams in English and Spanish and use Git-based workflows, code review, and AI-assisted development tools.
 
-I have also built healthcare interfaces for **D.MED Healthcare Group**, developed web platforms and API integrations at **Cybernetips**, and applied cybersecurity and infrastructure experience at **DNCD**.
+🧩 WordPress: Custom themes and plugins, Gutenberg, ACF Pro, WooCommerce, REST API
+⚛️ Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind
+🚀 Quality: Core Web Vitals, accessibility (WCAG), technical SEO, performance
+🔌 Integrations: HubSpot, Arlo, Moodle, Mailchimp, analytics and marketing tools
+🔐 Additional experience: Security hardening, Azure, Cloudflare, production support
+🌎 Location & availability: Santo Domingo, Dominican Republic · Remote and relocation opportunities
+🔗 Portfolio: oliverodev.com
+📬 Email: olivero_canario@hotmail.com
+💼 LinkedIn: linkedin.com/in/alexis-olivero
 
-I also created **Media Audit**, an independent WordPress plugin featuring batch processing, AJAX workflows, filtering, CSV exports, page-builder integrations, risk scoring, and recoverable cleanup tools.
-
-- 💻 **Focus:** React, Next.js, TypeScript, WordPress and Webflow
-- ♿ **Quality:** Accessibility, responsive design, Core Web Vitals and technical SEO
-- 🔐 **Additional experience:** Web security, Azure, Cloudflare and production maintenance
-- 🌎 **Availability:** Remote roles, international collaboration, freelance projects and relocation opportunities
-- 🔗 **Portfolio:** [oliverodev.com](https://oliverodev.com)
-- 📬 **Email:** [olivero_canario@hotmail.com](mailto:olivero_canario@hotmail.com)
-
----
-
-### Certifications
+***
+Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner-%23FF9900.svg?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner" />
   <img src="https://img.shields.io/badge/CompTIA%20Security%2B-%23E32636.svg?style=flat-square&logo=comptia&logoColor=white" alt="CompTIA Security+" />
-  <img src="https://img.shields.io/badge/Webflow%20101-%234353FF.svg?style=flat-square&logo=webflow&logoColor=white" alt="Webflow 101" />
+  <img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner%20Essentials-%23FF9900.svg?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner Essentials" />
+  <img src="https://img.shields.io/badge/IBM%20IT%20Fundamentals-%23052FAD.svg?style=flat-square&logo=ibm&logoColor=white" alt="IBM IT Fundamentals" />
   <img src="https://img.shields.io/badge/Scrum%20Fundamentals-%23008080.svg?style=flat-square&logo=scrumalliance&logoColor=white" alt="Scrum Fundamentals" />
-  <img src="https://img.shields.io/badge/IT%20Fundamentals%20(IBM)-%23052FAD.svg?style=flat-square&logo=ibm&logoColor=white" alt="IT Fundamentals" />
-  <img src="https://img.shields.io/badge/Ethical%20Hacking-%23000000.svg?style=flat-square&logo=protonmail&logoColor=white" alt="Ethical Hacking" />
+  <img src="https://img.shields.io/badge/Webflow%20101-%234353FF.svg?style=flat-square&logo=webflow&logoColor=white" alt="Webflow 101" />
 </p>
 
----
-
-### Tech Stack
+***
+Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vue,typescript,tailwind,sass,wordpress,php,python,webflow" alt="Languages & Frameworks" />
+  <img src="https://skillicons.dev/icons?i=php,wordpress,js,ts,react,nextjs,html,css,sass,tailwind,webflow,python" alt="Languages & Frameworks" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,vercel,netlify,cloudflare,figma,notion,linux,vscode" alt="Tools & Cloud" />
+  <img src="https://skillicons.dev/icons?i=git,github,azure,aws,docker,postman,vercel,cloudflare,figma,linux,vscode" alt="Tools & Cloud" />
 </p>
 
----
+***
+Selected Projects
 
-### WordPress Plugins I've Built
+Project	Description	Stack	Link
+Coactive Unified Search	WordPress plugin combining site content and HubSpot Knowledge Base results in an accessible search overlay, with rate limiting, caching, and resilient source handling.	PHP, WordPress REST API, JavaScript, HubSpot CMS API	Repository
+OliveroDev Media Audit	Scans content, metadata, theme settings, and page builders to identify unused media; includes batch scans, filters, exports, and recoverable cleanup.	PHP, MySQL, JavaScript, AJAX, WP-Cron	Repository
+OliveroDev Portfolio	Personal portfolio showcasing web development work and services.	React, TypeScript	Live site
+	***
+WordPress Plugins
 
-| Plugin | Description |
-| :----- | :---------- |
-| [**Auto Heading Tags**](https://github.com/wolfslender/auto-heading-tags) | Automatically generates and manages heading tags for better SEO and content structure. |
-| [**Login Captcha**](https://github.com/wolfslender/Login-Captcha) | Adds a CAPTCHA layer to WordPress login forms for enhanced security. |
-| [**Server WP Info**](https://github.com/wolfslender/server-wp-info) | Displays detailed server and WordPress environment information in the admin dashboard. |
-| [**Olivero Media Audit**](https://github.com/wolfslender/Olivero-Media-Audit) | Audits media library usage, identifies orphans, and optimizes storage. |
-| [**Bing News Scraper**](https://github.com/wolfslender/Bing-News-Scrapper) | Scrapes and displays Bing News headlines within WordPress. |
-| [**cURL Timeout Fix**](https://github.com/wolfslender/curl-timeout-fix) | Patches common cURL timeout issues in WordPress HTTP API calls. |
-
----
-
-### Featured Projects
-
-| Project | Description | Stack | Links |
-| :------ | :---------- | :---- | :---- |
-| **Modern Portfolio Website** | Responsive portfolio with custom UI and optimized performance. | React, TypeScript, TailwindCSS | [Live](https://oliverodev.com/) · [Repo](https://github.com/wolfslender/wolfslender) |
-| **Company Website Redesign** | Full corporate site rebuild with custom CMS workflows. | WordPress, Webflow, ACF, PHP | [Live](https://www.cst.pr.gov/) |
-| **E-commerce & Storytelling Platform** | Online store + story-driven product experience. | WordPress, WooCommerce, React | [Live](https://casitadecuentos.com/) |
-
----
-
-### Connect with Me
+Plugin	Description
+OliveroDev Media Audit	Finds unused media and supports safe, recoverable library cleanup.
+Auto Heading Tags	Automatically generates and manages heading tags for better SEO and content structure.
+Login Captcha	Adds a CAPTCHA layer to WordPress login forms.
+Server WP Info	Displays server and WordPress environment information in the admin dashboard.
+Bing News Scraper	Scrapes and displays Bing News headlines within WordPress.
+cURL Timeout Fix	Helps address common cURL timeout issues in WordPress HTTP API calls.
+	***
+Connect with Me
 
 <p align="center">
   <a href="https://linkedin.com/in/alexis-olivero" target="_blank">
@@ -99,8 +89,6 @@ I also created **Media Audit**, an independent WordPress plugin featuring batch 
     <img src="https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=wolfslender&label=Profile%20Views&color=0d9488&style=flat" alt="Profile Views" />
